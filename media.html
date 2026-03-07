@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Elements</title>
+</head>
+<body>
+    <header>
+        <h1>Media Elements</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Photos of the food</h2>
+            <figure>
+                <img src="images/bbq-img1.jpg" width="500" height="300" alt="photo off bbq assortment in a tray">
+                <figcaption> we have the <em>meats</em></figcaption>
+            </figure>
+
+            <figure>
+                <picture>
+                    <source srcset="images/bbq-img2.jpg" media="(orientation: portrait)">
+                    <source srcset="images/bbq-img3.jpg" media="(orientation: landscape)">
+                    <img src="images/grill-master.jpg" width="500" alt="Photo of the grill master grilling">
+                </picture>
+            <figcaption>The grill masters cooking</figcaption>
+
+            </figure>
+            
+        </section>
+
+        <hr>
+
+        <figure>
+            <figcaption style="background-color: white;">Exclusive interview with the grill</figcaption>
+            <audio controls loop muted src="audio/fire-noises.mp3"></audio>
+
+        </figure>
+
+        <hr>
+
+        <figure>
+            <video controls width="300" poster="images/bbq-img1.jpg">
+                <source src="video/grilling-video.mp4" type="video/mp4">
+                <track kind="captions" src="captions.vtt" srclang="en" label="English">
+            </video>
+            <figcaption style="background-color: white;">Come on down to Mr.Meat</figcaption>
+        </figure>
+
+        <hr>
+
+        <section>
+            <h2>This is how we fire up our grill</h2>
+            <iframe width="460" height="300" src="https://youtu.be/NGucNJ67_wg?si=Q-u4XC50-5-S1NBM" title="How we fire up our grill" allowfullscreen></iframe>
+        </section>
+
+        <hr>
+ 
+        <section>
+            <h2>Embed Element</h2>
+            <embed type="image/svg+xml" src="images/wilderness.svg" width="200" height="200">
+        </section>
+
+
+        <hr>
+
+        <section>
+            <h2>Object Element</h2>
+            <object data="images/wilderness.svg" type="image/svg+xml" width="200" height="200">
+                <param name="autoplay" value="true">
+                <p>Your browser does not support embedded SVG.</p>
+            </object>
+        </section>
+
+         <hr>
+
+        <section>
+            <h2>Canvas Drawing</h2>
+            <canvas id="myCanvas" width="200" height="200"></canvas>
+            <script>
+                const canvas = document.getElementById('myCanvas');
+                const ctx = canvas.getContext('2d');
+                ctx.fillStyle = 'blue';
+                ctx.fillRect(10, 10, 100, 80);
+            </script>
+        </section>
+
+        <hr>
+
+  
+        <section>
+            <h2>More shapes</h2>
+            <svg width="200" height="200">
+                <circle cx="50" cy="50" r="40" stroke="red" stroke-width="4" fill="black"/>
+                <rect x="110" y="10" width="80" height="80" stroke="blue" stroke-width="4" fill="yellow"/>
+            </svg>
+        </section>
+
+        <hr>
+
+        <section>
+            <h4>Click the image below to find us on Yelp</h4>
+            <img src="images/yelp-logo.png" width="300" height="150" alt="Photo of the yelp logo" usemap="#yelp-photoLink">
+
+            <map name="yelp-photoLink">
+                <area shape="rect" coords="0,0,300,150" href="https://www.yelp.com/search?find_desc=Barbeque&find_loc=San+Diego%2C+CA&dd_referrer=https%3A%2F%2Fwww.google.com%2F" alt="photo link that takes you to our resturant on yelp">
+            </map>
+        </section>
+
+    </main>
+</body>
+</html>
