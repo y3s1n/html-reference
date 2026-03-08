@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Media Elements</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
@@ -33,7 +34,7 @@
         <hr>
 
         <figure>
-            <figcaption style="background-color: white;">Exclusive interview with the grill</figcaption>
+            <figcaption>Exclusive interview with the grill</figcaption>
             <audio controls loop muted src="audio/fire-noises.mp3"></audio>
 
         </figure>
@@ -45,7 +46,7 @@
                 <source src="video/grilling-video.mp4" type="video/mp4">
                 <track kind="captions" src="captions.vtt" srclang="en" label="English">
             </video>
-            <figcaption style="background-color: white;">Come on down to Mr.Meat</figcaption>
+            <figcaption>Come on down to Mr.Meat</figcaption>
         </figure>
 
         <hr>
@@ -68,7 +69,6 @@
         <section>
             <h2>Object Element</h2>
             <object data="images/wilderness.svg" type="image/svg+xml" width="200" height="200">
-                <param name="autoplay" value="true">
                 <p>Your browser does not support embedded SVG.</p>
             </object>
         </section>
@@ -100,7 +100,7 @@
         <hr>
 
         <section>
-            <h4>Click the image below to find us on Yelp</h4>
+            <h2>Click The Image To Find Us On Yelp</h2>
             <img src="images/yelp-logo.png" width="300" height="150" alt="Photo of the yelp logo" usemap="#yelp-photoLink">
 
             <map name="yelp-photoLink">

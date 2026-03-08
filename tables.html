@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Elements</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Table Elements</h1>
+    </header>
+
+    <main>
+        <table>
+            <caption>
+                Programming languages
+            </caption>
+            <colgroup>
+                <col span="1" class="example-language">
+                <col span="1" class="type-language">
+                <col span="1" class="machine-readability">
+            </colgroup>
+            <thead>
+                <tr>
+
+                    <th scope="col">Language</th>
+                    <th scope="col">language type</th>
+                    <th scope="col">proximity to machine language</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Binary</th>
+                    <th>Machine language</th>
+                    <th>closest</th>
+                </tr>
+                <tr>
+                    <th scope="row">x86 assembly, ARM assembly</th>
+                    <th>Assembly language</th>
+                    <th>Very close</th>
+                </tr>
+                <tr>
+                    <th scope="row">C,C++</th>
+                    <th>Mid-level language</th>
+                    <th>intermediate</th>
+                </tr>
+                <tr>
+                    <th scope="row">Python,Java,JavaScript</th>
+                    <th>High-level language</th>
+                    <th>Furthest</th>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th scope="row" colspan="2">Most versitile language</th>
+                    <td>C++</td>
+                </tr>
+            </tfoot>
+
+        </table>
+
+        <table>
+            <caption>
+                Time Temperature Stress For Selected Composite Laminates
+            </caption>
+            <colgroup>
+                <col>
+                <col span="1" class="Cure-time">
+                <col span="1" class="Cure-temperature">
+                <col span="1" class="Tencile-stress">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th scope="col"></th>
+                    <th scope="col">Cure Time</th>
+                    <th scope="col">Cure Temperature</th>
+                    <th scope="col">Tensile Stress MPa</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Cabron Fiber Reinforced Polymer</th>
+                    <th rowspan="3">180 minutes</th>
+                    <th rowspan="3">121&deg; celsius</th>
+                    <th>1896</th>
+                </tr>
+                <tr>
+                    <th scope="row">Glass Fiber Reinforced Polymer</th>
+                    <th>424</th>
+                </tr>
+                <tr>
+                    <th scope="row">Kevlar Fiber Reinforced Polymer</th>
+                    <th>558</th>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th scope="row" colspan="3">Highest strength/stiffness</th>
+                    <th>Carbon Fiber Composite</th>
+                </tr>
+            </tfoot>
+
+        </table>
+    </main>
+</body>
+</html>
