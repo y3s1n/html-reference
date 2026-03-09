@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms and Input</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <form action="#" method="get" id="login-form" enctype="application/x-www-form-urlencoded" novalidate>
+        <div>
+            <label for="full-name">Enter your full name </label>
+            <input type="text" name="full-name" id="full-name" autofocus placeholder="full name" minlength="3" required tabindex="1">
+        </div>
+        <div>
+            <label for="email">Enter your email</label>
+            <input type="email" name="email" id="email" placeholder="example@gmail.com" tabindex="2">
+        </div>
+        <div>
+            <label for="password">Enter your password</label>
+            <input type="password" name="password" id="password" autocomplete="new-password" tabindex="3">
+        </div>
+        <button class="submitBtn" type="submit">Enter</button>
+        <button type="reset" disabled>reset</button>
+    </form>
+
+
+    <form action="#">
+        <label for="contact">Enter Phone number</label>
+        <input type="tel" id="contact" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+        <button type="button"> submit</button>
+    </form>
+
+    <hr>
+
+    <form>
+        <fieldset>
+            <legend>Choose your side</legend>
+            <label for="potato-salad">potato salad</label>
+            <input type="radio" id="potato-salad" name="side" value="potato"> <br>
+
+            <label for="mac-n-cheese">mac and cheese</label>
+            <input type="radio" id="mac-n-cheese" name="side" value="mac"> <br>
+
+            <label for="brisket-chilli">brisket chilli</label>
+            <input type="radio" id="brisket-chilli" name="side" value="chilli"> <br>
+
+        </fieldset>
+    </form>
+
+    <hr>
+
+    <form>
+        <label for="event-date">Enter event date</label>
+        <input type="date" id="event-date" name="data" value="2026-03-08" min="2026-03-08" max="2027-03-08">
+
+        <label for="event-time">pick a time for the event</label>
+        <input type="time" id="event-time" name="time" min="09:00" max="17:00">
+    </form>
+
+    <form>
+        <label for="meeting-time">choose a time for your meeting</label>
+        <input type="datetime-local" id="meeting-time" name="meeting-time" value="2026-03-08T20:15" min="2026-03-08T20:15" max="2027-03-08T20:15">
+    </form>
+
+    <form>
+        <label for="month">pick your favorite month:</label>
+        <input type="month" id="month" name="month" min="2026-01" value="2026-12">
+
+        <label for="camp-week">pick your favorite week:</label>
+        <input type="week" name="week" id="camp-week" min="2026-W18" max="2026-W26" required>
+    </form>
+
+    <form >
+        <label for="fav-number">pick a multiple of 5 between 5 and 100</label>
+        <input type="number" id="fav-number" name="number" min="5" max="100" step="5">
+        <button type="submit">enter</button>
+    </form>
+
+    <form oninput="result.value = slider.value">
+        <label for="slider">Volume</label>
+        <input type="range" id="slider" min="0" max="100" step="1">
+        <output name="result" for="slider">50</output>
+    </form>
+
+    <form>
+        <label for="fav-color">pick your favorite color</label>
+        <input type="color" id="fav-color" name="fav-color" value="#ff0000">
+    </form>
+
+    <form>
+        <label for="homework">Submit homewokr as a PDF file</label>
+        <input type="file" accept=".pdf" id="homework" multiple>
+        <button type="submit">submit</button>
+    </form>
+
+    <form>
+        <label for="TOS">I agree to the terms of service</label>
+        <input type="checkbox" id="TOS" name="TOS" checked>
+        <label for="newsletter">I want to recieve promotional emails</label>
+        <input type="checkbox" id="newsletter" name="newsletter">
+    </form>
+
+    <form>
+        <label for="id">Enter your ID</label>
+        <input type="number" id="id" name="id">
+        <input type="submit" value="Submit">
+        <input type="button" value="Button">
+        <input type="reset" value="Reset">
+        <input type="image" alt="login" src="images/submit-photo.png">
+        <input type="hidden" id="tag" value="8687">
+    </form>
+
+    <form>
+        <label for="search">Search for content</label>
+        <input type="search" id="search" name="q">
+    </form>
+
+
+
+    <form>
+        <label for="url">Enter a http url</label>
+        <input type="url" name="url" id="url" placeholder="https://example.com" pattern="https://.*">
+    </form><br>
+
+    <form>
+        <label for="story">here is my story</label>
+        <textarea name="story" id="story" rows="5" cols="30" maxlength="250" placeholder="write text here" readonly>my story</textarea>
+    </form>
+
+    <form>
+        <label for="snack">pick your healthy snack</label>
+        <select name="snack" id="snack">
+            <optgroup label="fruits">
+                <option value="apples" selected>apples</option>
+                <option value="pears">pears</option>
+                <option value="bananas">bananas</option>
+            </optgroup>
+            <optgroup label="vegtables">
+                <option value="cucumber">cucumber</option>
+                <option value="carrots">carrots</option>
+                <option value="celery">celery</option>
+            </optgroup>
+        </select>
+    </form>
+
+    <label for="icecream">Choose an icecream flavor:</label>
+    <input type="text" id="icecream" list="icecream-flavors">
+
+    <datalist id="icecream-flavors">
+        <option value="Chocolate"></option>
+        <option value="Vanilla"></option>
+        <option value="Strawberry"></option>
+    </datalist> 
+
+    <form>
+        <label for="meter">some meter</label>
+        <meter value="50" id="meter" min="0" max="100" low="33" high="66" optimum="80"></meter>
+    </form>
+
+    <form>
+        <label for="progress-bar">progress</label>
+        <progress id="progress-bar" max="100" value="70">70%</progress>
+        <label for="no-value-bar">fluctuating bar</label>
+        <progress id="no-value-bar" max="100"></progress>
+    </form>
+
+
+
+    
+</body>
+</html>
