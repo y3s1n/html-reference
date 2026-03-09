@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Structure Elements</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+   
+    <h1>Structure Elements Reference</h1>
+
+   
+    <nav>
+        <h2>Table of Contents</h2>
+        <ol>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#glossary">Glossary</a></li>
+            <li><a href="#toolbar">Toolbar</a></li>
+            <li><a href="#extras">Extras</a></li>
+        </ol>
+    </nav>
+
+   
+    <main>
+
+      
+        <section id="experience">
+            <h2>Experience</h2>
+
+            
+            <article>
+               
+                <header>
+                    <h3>Software Engineering Virtual Internship - JPMorgan Chase &amp; Co</h3>
+                    <p><time datetime="2024-11">November 2024</time></p>
+                </header>
+
+              
+                <aside>
+                    <p>This role focused on backend development with Spring Boot and Apache Kafka.</p>
+                </aside>
+
+            
+                <ul>
+                    <li>Integrated Apache Kafka into the Midas Core Spring application
+                        <ul>
+                            <li>Configured producer and consumer settings
+                                <ul>
+                                    <li>Set serialization to JSON format</li>
+                                    <li>Tuned consumer poll intervals</li>
+                                </ul>
+                            </li>
+                            <li>Created topic partitioning strategy</li>
+                        </ul>
+                    </li>
+                    <li>Developed a listener service that deserializes and processes transaction data</li>
+                    <li>Implemented REST API endpoints using Spring Boot</li>
+                </ul>
+
+                
+                <footer>
+                    <p>Completed via Forage virtual experience program.</p>
+                </footer>
+            </article>
+        </section>
+
+        <hr>
+
+   
+        <section id="projects">
+            <h3>Projects</h3>
+
+            <article>
+                <header>
+                    <h4>Projects Built at USD</h4>
+                </header>
+
+             
+                <ol start="3" reversed>
+                    <li value="3">Simulated Memory - created DRAM, virtual memory, and 2-way set associative cache</li>
+                    <li value="2">Shell Project - developed a custom shell interface using C</li>
+                    <li value="1">Personal Website - deployed on AWS for scalability</li>
+                </ol>
+
+                <footer>
+                    <p>All projects completed between 2023-2025.</p>
+                </footer>
+            </article>
+        </section>
+
+        <hr>
+
+       
+        <section id="skills">
+            <h3>Skills</h3>
+
+            <ul>
+                <li><strong>Languages</strong>: Java, C/C++, JavaScript, Python, HTML/CSS, MySQL</li>
+                <li><strong>Tools</strong>: AWS, Git, Spring Boot, Node.js</li>
+            </ul>
+        </section>
+
+        <hr>
+
+       
+        <section id="glossary">
+            <h3>Glossary</h3>
+
+      
+            <dl>
+                <dt>HTML</dt>
+                <dd>HyperText Markup Language — the standard markup language for web pages.</dd>
+                <dt>CSS</dt>
+                <dd>Cascading Style Sheets — used for styling and layout.</dd>
+                <dt>API</dt>
+                <dd>Application Programming Interface — a set of protocols for building software.</dd>
+            </dl>
+        </section>
+
+        <hr>
+
+       
+        <section id="toolbar">
+            <h3>Toolbar</h3>
+
+            
+            <menu>
+                <li><button type="button">Copy</button></li>
+                <li><button type="button">Paste</button></li>
+                <li><button type="button">Cut</button></li>
+            </menu>
+        </section>
+
+        <hr>
+
+        <section id="extras">
+            <h3>Extras</h3>
+
+           
+            <details>
+                <summary>What is this page?</summary>
+                <p>This page demonstrates every structural HTML element in a single reference document.</p>
+            </details>
+
+            <h4>Dialog Demo</h4>
+
+            
+            <button commandfor="site-dialog" command="show-modal">Open Dialog</button>
+            <dialog id="site-dialog">
+                <h5>Welcome</h5>
+                <p>This is a modal dialog</p>
+                <form method="dialog">
+                    <button>Close</button>
+                </form>
+            </dialog>
+
+            <h4>Template &amp; Slot</h4>
+
+         
+            <template id="user-card">
+                <div>Name:
+
+                    <slot name="username"></slot>
+                </div>
+                <div>Birthday:
+                    <slot name="birthday"></slot>
+                </div>
+            </template>
+            <p>A <code>&lt;template&gt;</code> with <code>&lt;slot&gt;</code> elements, open dev tools to see it</p>
+
+           
+            <div>
+                <h5>Additional Notes</h5>
+                <h6>Disclaimer</h6>
+            </div>
+        </section>
+
+    </main>
+
+   
+    <footer>
+        <p>&copy; All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
