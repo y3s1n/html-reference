@@ -14,18 +14,28 @@
     <base href="/html-reference/">
     <link rel="stylesheet" href="/html-reference/styles.css">
     <link rel="icon" href="/html-reference/images/Mr.Meat-Favicon.png">
-    <link rel="cannonical" href="www.example.com">
+    <link rel="canonical" href="https://www.example.com/html-reference/index.html">
     <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <header>
-        <h1>Mr. Beef <span dir="rtl" lang="ar">رجل اللحم</span></h1>
-    </header>
-    <main>
-    </main>
-    <footer>
-        <p>Contact <span lang="fr">le resturant</span> here</p>
-    </footer>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+    </style>
+    <script defer src="script.js"></script>
     
-</body>
+    </head>
+    <body role="document">
+        <header role="banner">
+            <noscript> Javascript is turned off, some features may not be available</noscript>
+            <h1>Mr. Beef <span dir="rtl" lang="ar">رجل اللحم</span></h1>
+        </header>
+        <main role="main">
+            <p>Welcome to Mr. Beef's restaurant we have the MEATS!</p>
+        </main>
+        <footer role="contentinfo">
+            <p>&copy; 2026 Mr. Beef's Restaurant. All rights reserved.</p>
+            <p>Contact <span lang="fr">le resturant</span> here</p>
+        </footer>
+        
+    </body>
 </html>

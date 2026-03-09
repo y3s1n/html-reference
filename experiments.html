@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>500-Layer Nested Divs</h1>
+
+    <!--
+        How this works:
+        Writing 500 nested <div> elements by hand in raw HTML would be impractical,
+        so instead a small inline JavaScript generates them at page load.
+
+        1. A single empty <div id="nest-root"> acts as the starting container.
+        2. The <script> below defines two arrays of 20 colors — one for borders, one
+           for backgrounds — that cycle every 20 layers so each layer is visually distinct.
+        3. A for-loop runs from 1 to 500. On each iteration it:
+           a. Creates a new <div> element with document.createElement('div').
+           b. Applies inline styles: 2px padding, a 1px solid colored border, and a
+              colored background (picked from the arrays using modulo 20).
+           c. Adds a text node labeling the layer number (e.g. "Layer 1", "Layer 2", …).
+           d. Appends the new <div> as a child of the previous one.
+           e. Updates the "parent" variable to point to the newly created <div>, so the
+              next iteration nests inside it.
+        4. The result is 500 <div> elements nested inside each other, each with a unique
+           border/background color that repeats every 20 layers. You can inspect all 500
+           layers in the browser's DevTools Elements panel.
+    -->
+
+    <div id="nest-root"></div>
+
+    <script>
+        var colors = ['#e74c3c','#e67e22','#f1c40f','#2ecc71','#1abc9c','#3498db','#2980b9','#9b59b6','#8e44ad','#34495e','#c0392b','#d35400','#f39c12','#27ae60','#16a085','#2471a3','#1a5276','#7d3c98','#6c3483','#2c3e50'];
+        var bgs = ['#fdecea','#fdf2e9','#fef9e7','#eafaf1','#e8f8f5','#ebf5fb','#d6eaf8','#f4ecf7','#ebdef0','#ebedef','#f9ebea','#fbeee6','#fef5e7','#e9f7ef','#e8f6f3','#d4e6f1','#d6eaf8','#f2e4f7','#e8daef','#d5d8dc'];
+        var parent = document.getElementById('nest-root');
+        for (var i = 1; i <= 500; i++) {
+            var ci = (i - 1) % 20;
+            var div = document.createElement('div');
+            div.style.padding = '2px';
+            div.style.border = '1px solid ' + colors[ci];
+            div.style.background = bgs[ci];
+            div.appendChild(document.createTextNode(i === 500 ? 'Layer 500 (innermost)' : 'Layer ' + i));
+            parent.appendChild(div);
+            parent = div;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested UL Experiment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>400 Layer Nested Unordered List</h1>
+
+    <!--
+        How this works:
+        Writing 400 nested <ul>/<li> pairs by hand would be impractical, so an inline
+        script generates them at page load. It starts with a root <ul>, then for each
+        layer creates an <li> containing a text label and a child <ul>. The nested <ul>
+        is placed inside the <li> (before </li> closes), which is proper nesting.
+        The innermost layer gets just an <li> with no further child <ul>.
+        Inspect the DOM in DevTools to see all 400 levels.
+    -->
+
+    <ul id="nest-root"></ul>
+
+    <script>
+        var parent = document.getElementById('nest-root');
+        for (var i = 1; i <= 400; i++) {
+            var li = document.createElement('li');
+            li.appendChild(document.createTextNode(i === 400 ? 'Layer 400 (innermost)' : 'Layer ' + i));
+            parent.appendChild(li);
+            if (i < 400) {
+                var ul = document.createElement('ul');
+                li.appendChild(ul);
+                parent = ul;
+            }
+        }
+    </script>
+
+</body>
+</html>

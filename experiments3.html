@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Stress Test</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>DOM Stress Test</h1>
+
+    <!-- THIS WILL CRASH YOUR BROWSER -->
+    <!--
+        What this does:
+        This page stress-tests the browser's DOM rendering engine by using JavaScript
+        to create and append 50000 <div> elements into a single container at page load.
+        Each <div> contains a text label ("Element 0" through "Element 49999").
+        This is useful for testing how well a browser handles a very large number of DOM
+        nodes — you may notice lag when scrolling, inspecting DevTools, or interacting
+        with the page. It demonstrates that while the DOM can hold massive numbers of
+        elements, performance degrades significantly at scale.
+    -->
+
+    <div id="container"></div>
+
+    <script>
+        var container = document.getElementById('container');
+        for (var i = 0; i < 50000; i++) {
+            var div = document.createElement('div');
+            div.textContent = 'Element ' + i;
+            container.appendChild(div);
+        }
+    </script>
+
+</body>
+</html>
